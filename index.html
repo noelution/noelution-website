@@ -156,8 +156,8 @@ html .hero .bit-strip{display:none}
 @media (hover:none),(width<768px){
   .reel-stage{transform:none!important;will-change:auto!important}
 }
-/* phones and tablets: the work list keeps its words and the reel video, without the screenshot thumbnails */
-@media (hover:none),(width<768px){html .wx-thumb{display:none}}
+/* phones and tablets: only the reel video, no work list under it (laptops keep the list and its hover preview) */
+@media (hover:none),(width<768px){html .wx{display:none}}
 /* vinyl: pill -> record rack -> mini player, in the slot left of the lo-fi pill */
 .vx-dock{--lab:#ffb27a;--r:1.25rem;--b:1.25rem;--off:8rem;--pw:6rem;--ph:2.75rem;--sz:8.5rem;--soft:cubic-bezier(.22,1,.36,1);font-variant-numeric:slashed-zero;color:#eceae6}
 .vx-dock button{font:inherit;color:inherit}
